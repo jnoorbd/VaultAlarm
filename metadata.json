@@ -1,0 +1,5 @@
+{
+  "name": "VaultAlarm: Smart Productivity",
+  "description": "An offline-first Smart Alarm and Lifetime Data Vault for productivity and secure local storage.",
+  "requestFramePermissions": []
+}
